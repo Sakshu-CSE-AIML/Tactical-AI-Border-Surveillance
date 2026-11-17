@@ -1,0 +1,11 @@
+Known_Faces/*
+cache/
+alerts/
+*.pkl
+*.pt
+*.csv
+*.jpg
+__pycache__/
+venv/
+.venv/
+.env
